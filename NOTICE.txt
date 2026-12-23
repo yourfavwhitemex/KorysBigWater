@@ -1,0 +1,15 @@
+KORY'S BIG WATER - A MEXGAMING GAME
+
+Music and most sound effects (every file in audio/ except rain.mp3 and thunder.mp3)
+  HAP 8-Bit SFX & Music Pack V2, Hunter Audio Production.
+  Licensed for use inside this game. Do not extract, resell or redistribute the sounds on their own.
+
+Rain and thunder (audio/rain.mp3, audio/thunder.mp3)
+  Weather Elements Freebie, CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+  Trimmed and converted to MP3.
+
+World map
+  Made with Natural Earth map data (public domain): https://www.naturalearthdata.com
+
+Lettering
+  Jersey 10, Jersey 15 and Jersey 25, SIL Open Font License 1.1: https://openfontlicense.org
