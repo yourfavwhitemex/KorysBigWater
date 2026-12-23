@@ -18,6 +18,8 @@ Fly a seaplane over the world, land at 19 rivers, lakes and deep-sea spots, and 
 
 Big fish: rod up, then drop it and reel fast. When it runs, stop reeling and let the drag work. When it jumps, drop the rod.
 
+The phone button next to the speaker turns vibration on and off. Android gets full patterns. iPhones only allow a small tick when you tap.
+
 ## Run it
 
 Plain HTML and JavaScript, no build step. Serve the folder with any web server:
